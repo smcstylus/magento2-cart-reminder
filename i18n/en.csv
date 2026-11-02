@@ -1,0 +1,72 @@
+SMCstylus Cart Reminder - Help,SMCstylus Cart Reminder - Help
+SMCstylus Cart Reminder - About,SMCstylus Cart Reminder - About
+Close,Close
+Subtotal,Subtotal
+Email,Email
+Your email address,Your email address
+SMCstylus Modules,SMCstylus Modules
+Cart Reminder,Cart Reminder
+Configuration,Configuration
+Help,Help
+About Page,About Page
+About,About
+General,General
+A popup reminds visitors of the products in their cart. It is never shown in the cart or the checkout.,A popup reminds visitors of the products in their cart. It is never shown in the cart or the checkout.
+Enabled,Enabled
+Show after (seconds),Show after (seconds)
+"Time spent on the site with products in the cart, counted across pages.","Time spent on the site with products in the cart, counted across pages."
+Also When Leaving the Page,Also When Leaving the Page
+Computers only: shown earlier when the mouse leaves the page towards the tabs or the address bar.,Computers only: shown earlier when the mouse leaves the page towards the tabs or the address bar.
+Do Not Show Again after Closing for,Do Not Show Again after Closing for
+It is shown at most once per visit. It comes back sooner when the cart changes.,It is shown at most once per visit. It comes back sooner when the cart changes.
+Products Shown,Products Shown
+"1 to 10. The others are counted as ""+ N more products"".","1 to 10. The others are counted as ""+ N more products""."
+Texts,Texts
+The default texts are translated into the store's language. A text typed here is shown as typed.,The default texts are translated into the store's language. A text typed here is shown as typed.
+Title,Title
+Text,Text
+Button,Button
+Opens the checkout.,Opens the checkout.
+Link,Link
+Closes the popup.,Closes the popup.
+30 minutes,30 minutes
+1 hour,1 hour
+%1 hours,%1 hours
+Qty: %1,Qty: %1
++ 1 more product,+ 1 more product
++ %1 more products,+ %1 more products
+Something went wrong with the subscription.,Something went wrong with the subscription.
+Did you forget something in your cart?,Did you forget something in your cart?
+Your products are waiting for you. The order is not finished yet.,Your products are waiting for you. The order is not finished yet.
+Finish the order,Finish the order
+Continue shopping,Continue shopping
+1. What it does,1. What it does
+"A visitor who has products in the cart and has not finished the order sees a popup: the first products of the cart with their picture, quantity and price, the subtotal, a button that opens the checkout and a link that closes the popup.","A visitor who has products in the cart and has not finished the order sees a popup: the first products of the cart with their picture, quantity and price, the subtotal, a button that opens the checkout and a link that closes the popup."
+"With SMCstylus Newsletter Coupon, a visitor who can still get its first-order discount also sees its offer at the bottom of the popup and can subscribe from there.","With SMCstylus Newsletter Coupon, a visitor who can still get its first-order discount also sees its offer at the bottom of the popup and can subscribe from there."
+2. Settings,2. Settings
+Stores > Configuration > SMCstylus > Cart Reminder. Every setting can be changed per store view. The module is off after installation.,Stores > Configuration > SMCstylus > Cart Reminder. Every setting can be changed per store view. The module is off after installation.
+Setting,Setting
+What it does,What it does
+Shows the popup on this store view. Default: No.,Shows the popup on this store view. Default: No.
+"Time spent on the site with products in the cart, counted across pages. Default: 60.","Time spent on the site with products in the cart, counted across pages. Default: 60."
+Computers only: shown earlier when the mouse leaves the page towards the tabs or the address bar. Default: Yes.,Computers only: shown earlier when the mouse leaves the page towards the tabs or the address bar. Default: Yes.
+"30 minutes to 24 hours, default 24 hours. Counted from closing the popup or pressing its button.","30 minutes to 24 hours, default 24 hours. Counted from closing the popup or pressing its button."
+"1 to 10, default 3. The others are counted as ""+ N more products"".","1 to 10, default 3. The others are counted as ""+ N more products""."
+"Title, Text, Button, Link","Title, Text, Button, Link"
+"The popup's texts. The default texts are translated into the store's language. A text typed here is shown as typed, so type it in the store view's language.","The popup's texts. The default texts are translated into the store's language. A text typed here is shown as typed, so type it in the store view's language."
+3. When it is shown,3. When it is shown
+"Only with products in the cart, and never in the cart or the checkout.","Only with products in the cart, and never in the cart or the checkout."
+"At most once per visit. After it is closed, it stays away for the time set; it comes back sooner when the cart changes.","At most once per visit. After it is closed, it stays away for the time set; it comes back sooner when the cart changes."
+Never on top of the Newsletter Coupon popup: it waits until that one is closed.,Never on top of the Newsletter Coupon popup: it waits until that one is closed.
+What was shown is remembered in the visitor's browser only; nothing is stored on the server.,What was shown is remembered in the visitor's browser only; nothing is stored on the server.
+4. The newsletter offer,4. The newsletter offer
+The offer box is added only when all of these are true:,The offer box is added only when all of these are true:
+"SMCstylus Newsletter Coupon is installed and enabled for the store view, with a cart price rule chosen and its popup switched on.","SMCstylus Newsletter Coupon is installed and enabled for the store view, with a cart price rule chosen and its popup switched on."
+"The rule is active, assigned to the store's website and valid today.","The rule is active, assigned to the store's website and valid today."
+The visitor can still get the discount: a logged-in customer with no order on their account or email address and not subscribed yet; a guest who has not subscribed from the popup in this browser.,The visitor can still get the discount: a logged-in customer with no order on their account or email address and not subscribed yet; a guest who has not subscribed from the popup in this browser.
+"Its title, text, button and small print are the Newsletter Coupon popup's, with {{discount}} filled in, and its conditions are the rule's label for the store view. Change them in the Newsletter Coupon settings and in the rule; nothing is copied here.","Its title, text, button and small print are the Newsletter Coupon popup's, with {{discount}} filled in, and its conditions are the rule's label for the store view. Change them in the Newsletter Coupon settings and in the rule; nothing is copied here."
+"The e-mail address goes to Newsletter Coupon, exactly as from its own popup: the visitor gets the confirmation e-mail, and the code after confirming.","The e-mail address goes to Newsletter Coupon, exactly as from its own popup: the visitor gets the confirmation e-mail, and the code after confirming."
+"When the reminder showed the offer, the Newsletter Coupon popup is not shown in the same visit. Without Newsletter Coupon the reminder shows only the cart.","When the reminder showed the offer, the Newsletter Coupon popup is not shown in the same visit. Without Newsletter Coupon the reminder shows only the cart."
+5. Page cache and theme,5. Page cache and theme
+"The popup is part of the cached page. The cart and whether the visitor may see the offer are loaded by the browser with Magento's customer data, so the full page cache and Varnish keep working.","The popup is part of the cached page. The cart and whether the visitor may see the offer are loaded by the browser with Magento's customer data, so the full page cache and Varnish keep working."
+"The look follows the Newsletter Coupon popup. A theme can change the colours with CSS custom properties on .smc-cr, for example:","The look follows the Newsletter Coupon popup. A theme can change the colours with CSS custom properties on .smc-cr, for example:"

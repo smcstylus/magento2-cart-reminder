@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_CartReminder – Default Configuration.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-cart-reminder
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <smc_cart_reminder>
+            <general>
+                <enabled>0</enabled>
+                <delay>60</delay>
+                <exit_intent>1</exit_intent>
+                <pause>1440</pause>
+                <items>3</items>
+            </general>
+            <texts>
+                <title>Did you forget something in your cart?</title>
+                <text>Your products are waiting for you. The order is not finished yet.</text>
+                <button>Finish the order</button>
+                <link>Continue shopping</link>
+            </texts>
+        </smc_cart_reminder>
+    </default>
+</config>

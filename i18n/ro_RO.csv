@@ -1,0 +1,72 @@
+SMCstylus Cart Reminder - Help,SMCstylus Cart Reminder - Ajutor
+SMCstylus Cart Reminder - About,SMCstylus Cart Reminder - Despre
+Close,Închide
+Subtotal,Subtotal
+Email,Email
+Your email address,Adresa ta de e-mail
+SMCstylus Modules,Module SMCstylus
+Cart Reminder,Memento coș
+Configuration,Configurare
+Help,Ajutor
+About Page,Pagina Despre
+About,Despre
+General,General
+A popup reminds visitors of the products in their cart. It is never shown in the cart or the checkout.,Un popup le amintește vizitatorilor de produsele din coș. Nu apare niciodată în coș sau la finalizarea comenzii.
+Enabled,Activat
+Show after (seconds),Afișează după (secunde)
+"Time spent on the site with products in the cart, counted across pages.","Timpul petrecut pe site cu produse în coș, numărat pe toate paginile."
+Also When Leaving the Page,Și la părăsirea paginii
+Computers only: shown earlier when the mouse leaves the page towards the tabs or the address bar.,Doar pe calculator: apare mai devreme când mouse-ul iese din pagină spre file sau bara de adrese.
+Do Not Show Again after Closing for,"După închidere, nu mai afișa timp de"
+It is shown at most once per visit. It comes back sooner when the cart changes.,Apare cel mult o dată pe vizită. Revine mai devreme dacă se schimbă coșul.
+Products Shown,Produse afișate
+"1 to 10. The others are counted as ""+ N more products"".",Între 1 și 10. Celelalte sunt numărate ca „+ încă N produse”.
+Texts,Texte
+The default texts are translated into the store's language. A text typed here is shown as typed.,Textele implicite sunt traduse în limba magazinului. Un text scris aici apare exact cum a fost scris.
+Title,Titlu
+Text,Text
+Button,Buton
+Opens the checkout.,Deschide finalizarea comenzii.
+Link,Link
+Closes the popup.,Închide popup-ul.
+30 minutes,30 de minute
+1 hour,1 oră
+%1 hours,%1 ore
+Qty: %1,Cantitate: %1
++ 1 more product,+ încă 1 produs
++ %1 more products,+ încă %1 produse
+Something went wrong with the subscription.,Ceva nu a funcționat la abonare.
+Did you forget something in your cart?,Ai uitat ceva în coș?
+Your products are waiting for you. The order is not finished yet.,Produsele tale te așteaptă. Comanda nu este încă finalizată.
+Finish the order,Finalizează comanda
+Continue shopping,Continuă cumpărăturile
+1. What it does,1. Ce face
+"A visitor who has products in the cart and has not finished the order sees a popup: the first products of the cart with their picture, quantity and price, the subtotal, a button that opens the checkout and a link that closes the popup.","Un vizitator care are produse în coș și nu a finalizat comanda vede un popup: primele produse din coș cu imaginea, cantitatea și prețul lor, subtotalul, un buton care deschide finalizarea comenzii și un link care închide popup-ul."
+"With SMCstylus Newsletter Coupon, a visitor who can still get its first-order discount also sees its offer at the bottom of the popup and can subscribe from there.","Cu SMCstylus Newsletter Coupon, un vizitator care mai poate primi reducerea la prima comandă vede și oferta lui în partea de jos a popup-ului și se poate abona direct de acolo."
+2. Settings,2. Setări
+Stores > Configuration > SMCstylus > Cart Reminder. Every setting can be changed per store view. The module is off after installation.,Stores > Configuration > SMCstylus > Cart Reminder. Fiecare setare se poate schimba pe vizualizare de magazin. După instalare modulul este oprit.
+Setting,Setare
+What it does,Ce face
+Shows the popup on this store view. Default: No.,Afișează popup-ul pe această vizualizare de magazin. Implicit: Nu.
+"Time spent on the site with products in the cart, counted across pages. Default: 60.","Timpul petrecut pe site cu produse în coș, numărat pe toate paginile. Implicit: 60."
+Computers only: shown earlier when the mouse leaves the page towards the tabs or the address bar. Default: Yes.,Doar pe calculator: apare mai devreme când mouse-ul iese din pagină spre file sau bara de adrese. Implicit: Da.
+"30 minutes to 24 hours, default 24 hours. Counted from closing the popup or pressing its button.","Între 30 de minute și 24 de ore, implicit 24 de ore. Se numără de la închiderea popup-ului sau de la apăsarea butonului său."
+"1 to 10, default 3. The others are counted as ""+ N more products"".","Între 1 și 10, implicit 3. Celelalte sunt numărate ca „+ încă N produse”."
+"Title, Text, Button, Link","Titlu, Text, Buton, Link"
+"The popup's texts. The default texts are translated into the store's language. A text typed here is shown as typed, so type it in the store view's language.","Textele popup-ului. Textele implicite sunt traduse în limba magazinului. Un text scris aici apare exact cum a fost scris, deci scrie-l în limba vizualizării de magazin."
+3. When it is shown,3. Când apare
+"Only with products in the cart, and never in the cart or the checkout.",Doar cu produse în coș și niciodată în coș sau la finalizarea comenzii.
+"At most once per visit. After it is closed, it stays away for the time set; it comes back sooner when the cart changes.","Cel mult o dată pe vizită. După ce este închis, nu mai apare pe durata setată; revine mai devreme dacă se schimbă coșul."
+Never on top of the Newsletter Coupon popup: it waits until that one is closed.,Niciodată peste popup-ul Newsletter Coupon: așteaptă până când acela este închis.
+What was shown is remembered in the visitor's browser only; nothing is stored on the server.,Ce s-a afișat este reținut doar în browserul vizitatorului; nimic nu se salvează pe server.
+4. The newsletter offer,4. Oferta de newsletter
+The offer box is added only when all of these are true:,Caseta cu oferta apare doar când toate condițiile de mai jos sunt îndeplinite:
+"SMCstylus Newsletter Coupon is installed and enabled for the store view, with a cart price rule chosen and its popup switched on.","SMCstylus Newsletter Coupon este instalat și activat pe vizualizarea de magazin, cu o regulă de preț a coșului aleasă și cu popup-ul lui pornit."
+"The rule is active, assigned to the store's website and valid today.","Regula este activă, atribuită site-ului magazinului și valabilă astăzi."
+The visitor can still get the discount: a logged-in customer with no order on their account or email address and not subscribed yet; a guest who has not subscribed from the popup in this browser.,Vizitatorul mai poate primi reducerea: un client autentificat fără nicio comandă pe contul sau pe adresa lui de e-mail și încă neabonat; un vizitator neautentificat care nu s-a abonat din popup în acest browser.
+"Its title, text, button and small print are the Newsletter Coupon popup's, with {{discount}} filled in, and its conditions are the rule's label for the store view. Change them in the Newsletter Coupon settings and in the rule; nothing is copied here.","Titlul, textul, butonul și mențiunile sunt cele ale popup-ului Newsletter Coupon, cu {{discount}} completat, iar condițiile sunt eticheta regulii pentru vizualizarea de magazin. Le schimbi în setările Newsletter Coupon și în regulă; aici nu se copiază nimic."
+"The e-mail address goes to Newsletter Coupon, exactly as from its own popup: the visitor gets the confirmation e-mail, and the code after confirming.","Adresa de e-mail ajunge la Newsletter Coupon exact ca din popup-ul lui: vizitatorul primește e-mailul de confirmare, iar codul după ce confirmă."
+"When the reminder showed the offer, the Newsletter Coupon popup is not shown in the same visit. Without Newsletter Coupon the reminder shows only the cart.","Dacă mementoul a arătat oferta, popup-ul Newsletter Coupon nu mai apare în aceeași vizită. Fără Newsletter Coupon, mementoul arată doar coșul."
+5. Page cache and theme,5. Cache de pagină și temă
+"The popup is part of the cached page. The cart and whether the visitor may see the offer are loaded by the browser with Magento's customer data, so the full page cache and Varnish keep working.","Popup-ul face parte din pagina din cache. Coșul și dreptul vizitatorului de a vedea oferta sunt încărcate de browser prin datele de client ale Magento, deci cache-ul de pagină și Varnish funcționează în continuare."
+"The look follows the Newsletter Coupon popup. A theme can change the colours with CSS custom properties on .smc-cr, for example:","Aspectul urmează popup-ul Newsletter Coupon. O temă poate schimba culorile cu proprietăți CSS personalizate pe .smc-cr, de exemplu:"

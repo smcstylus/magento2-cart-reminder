@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_CartReminder – Admin menu.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-cart-reminder
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="SMCstylus_CartReminder::section" title="Cart Reminder" module="SMCstylus_CartReminder"
+             parent="SMCstylus_MainCore::root" sortOrder="370" resource="Magento_Backend::admin"/>
+        <add id="SMCstylus_CartReminder::config" title="Configuration" module="SMCstylus_CartReminder"
+             parent="SMCstylus_CartReminder::section" action="adminhtml/system_config/edit/section/smc_cart_reminder"
+             sortOrder="371" resource="SMCstylus_CartReminder::config"/>
+        <add id="SMCstylus_CartReminder::help" title="Help" module="SMCstylus_CartReminder"
+             parent="SMCstylus_CartReminder::section" action="smccartreminder/help/index" sortOrder="372"
+             resource="SMCstylus_CartReminder::help"/>
+        <add id="SMCstylus_CartReminder::about" title="About" module="SMCstylus_CartReminder"
+             parent="SMCstylus_CartReminder::section" action="smccartreminder/about/index" sortOrder="373"
+             resource="SMCstylus_CartReminder::about"/>
+    </menu>
+</config>

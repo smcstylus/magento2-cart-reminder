@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_CartReminder – Storefront DI: the private customer-data section.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-cart-reminder
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\Customer\CustomerData\SectionPoolInterface">
+        <arguments>
+            <argument name="sectionSourceMap" xsi:type="array">
+                <item name="smc-cart-reminder" xsi:type="string">SMCstylus\CartReminder\CustomerData\Offer</item>
+            </argument>
+        </arguments>
+    </type>
+</config>

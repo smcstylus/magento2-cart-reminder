@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_CartReminder – System configuration.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-cart-reminder
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="smc_cart_reminder" translate="label" sortOrder="370" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Cart Reminder</label>
+            <tab>smcstylus</tab>
+            <resource>SMCstylus_CartReminder::config</resource>
+            <group id="general" translate="label comment" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>General</label>
+                <comment>A popup reminds visitors of the products in their cart. It is never shown in the cart or the checkout.</comment>
+                <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Enabled</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="delay" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Show after (seconds)</label>
+                    <validate>required-entry validate-digits</validate>
+                    <comment>Time spent on the site with products in the cart, counted across pages.</comment>
+                </field>
+                <field id="exit_intent" translate="label comment" type="select" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Also When Leaving the Page</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>Computers only: shown earlier when the mouse leaves the page towards the tabs or the address bar.</comment>
+                </field>
+                <field id="pause" translate="label comment" type="select" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Do Not Show Again after Closing for</label>
+                    <source_model>SMCstylus\CartReminder\Model\Config\Source\Pause</source_model>
+                    <comment>It is shown at most once per visit. It comes back sooner when the cart changes.</comment>
+                </field>
+                <field id="items" translate="label comment" type="text" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Products Shown</label>
+                    <validate>required-entry validate-digits validate-digits-range digits-range-1-10</validate>
+                    <comment>1 to 10. The others are counted as "+ N more products".</comment>
+                </field>
+            </group>
+            <group id="texts" translate="label comment" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Texts</label>
+                <comment>The default texts are translated into the store's language. A text typed here is shown as typed.</comment>
+                <field id="title" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Title</label>
+                </field>
+                <field id="text" translate="label" type="textarea" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Text</label>
+                </field>
+                <field id="button" translate="label comment" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Button</label>
+                    <comment>Opens the checkout.</comment>
+                </field>
+                <field id="link" translate="label comment" type="text" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Link</label>
+                    <comment>Closes the popup.</comment>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>

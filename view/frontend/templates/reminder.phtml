@@ -1,0 +1,63 @@
+<?php
+/**
+ * SMCstylus_CartReminder – Reminder popup. The products are filled in by the script.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-cart-reminder
+ */
+
+/** @var \SMCstylus\CartReminder\Block\Reminder $block */
+/** @var \Magento\Framework\Escaper $escaper */
+$offer = $block->getOffer();
+$link = $block->getText('link');
+?>
+<div class="smc-cr" hidden
+     data-mage-init='<?= $escaper->escapeHtmlAttr(json_encode(['SMCstylus_CartReminder/js/reminder' => $block->getWidgetConfig()])) ?>'>
+    <div class="smc-cr__panel" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="smc-cr-title">
+        <button type="button" class="smc-cr__close" data-role="close"
+                aria-label="<?= $escaper->escapeHtmlAttr(__('Close')) ?>">&times;</button>
+        <h2 class="smc-cr__title" id="smc-cr-title"><?= $escaper->escapeHtml($block->getText('title')) ?></h2>
+        <?php if ($block->getText('text') !== ''): ?>
+            <p class="smc-cr__text"><?= nl2br($escaper->escapeHtml($block->getText('text'))) ?></p>
+        <?php endif; ?>
+        <ul class="smc-cr__items" data-role="items"></ul>
+        <p class="smc-cr__more" data-role="more" hidden></p>
+        <p class="smc-cr__total">
+            <span><?= $escaper->escapeHtml(__('Subtotal')) ?></span>
+            <span data-role="subtotal"></span>
+        </p>
+        <a class="action primary smc-cr__button" data-role="finish"
+           href="<?= $escaper->escapeUrl($block->getCheckoutUrl()) ?>"><?= $escaper->escapeHtml($block->getText('button')) ?></a>
+        <?php if ($offer !== []): ?>
+            <div class="smc-cr__offer" data-role="offer" hidden>
+                <h3 class="smc-cr__offer-title"><?= $escaper->escapeHtml($offer['title']) ?></h3>
+                <?php if ($offer['text'] !== ''): ?>
+                    <p class="smc-cr__offer-text"><?= nl2br($escaper->escapeHtml($offer['text'])) ?></p>
+                <?php endif; ?>
+                <form class="smc-cr__form" method="post" novalidate
+                      action="<?= $escaper->escapeUrl($block->getSubscribeUrl()) ?>">
+                    <input type="email" name="email" required autocomplete="email"
+                           aria-label="<?= $escaper->escapeHtmlAttr(__('Email')) ?>"
+                           placeholder="<?= $escaper->escapeHtmlAttr(__('Your email address')) ?>">
+                    <label class="smc-cr__trap" aria-hidden="true">
+                        <span>Website</span>
+                        <input type="text" name="website" tabindex="-1" autocomplete="off">
+                    </label>
+                    <button type="submit" class="action smc-cr__offer-button"><?= $escaper->escapeHtml($offer['button']) ?></button>
+                </form>
+                <p class="smc-cr__message" data-role="message" role="status" aria-live="polite"></p>
+                <?php if ($offer['rules'] !== ''): ?>
+                    <p class="smc-cr__rules"><?= $escaper->escapeHtml($offer['rules']) ?></p>
+                <?php endif; ?>
+                <?php if ($offer['note'] !== ''): ?>
+                    <p class="smc-cr__note"><?= nl2br($escaper->escapeHtml($offer['note'], ['a', 'strong', 'em', 'b', 'i'])) ?></p>
+                <?php endif; ?>
+            </div>
+        <?php endif; ?>
+        <?php if ($link !== ''): ?>
+            <button type="button" class="smc-cr__link" data-role="close"><?= $escaper->escapeHtml($link) ?></button>
+        <?php endif; ?>
+    </div>
+</div>

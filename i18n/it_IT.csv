@@ -1,0 +1,72 @@
+SMCstylus Cart Reminder - Help,SMCstylus Cart Reminder - Guida
+SMCstylus Cart Reminder - About,SMCstylus Cart Reminder - Informazioni
+Close,Chiudi
+Subtotal,Subtotale
+Email,Email
+Your email address,Il tuo indirizzo email
+SMCstylus Modules,Moduli SMCstylus
+Cart Reminder,Promemoria carrello
+Configuration,Configurazione
+Help,Guida
+About Page,Pagina Informazioni
+About,Informazioni
+General,Generale
+A popup reminds visitors of the products in their cart. It is never shown in the cart or the checkout.,Un popup ricorda ai visitatori i prodotti nel carrello. Non compare mai nel carrello né al checkout.
+Enabled,Abilitato
+Show after (seconds),Mostra dopo (secondi)
+"Time spent on the site with products in the cart, counted across pages.","Tempo trascorso sul sito con prodotti nel carrello, contato su tutte le pagine."
+Also When Leaving the Page,Anche quando si lascia la pagina
+Computers only: shown earlier when the mouse leaves the page towards the tabs or the address bar.,Solo su computer: compare prima quando il mouse lascia la pagina verso le schede o la barra degli indirizzi.
+Do Not Show Again after Closing for,"Dopo la chiusura, non mostrare di nuovo per"
+It is shown at most once per visit. It comes back sooner when the cart changes.,Compare al massimo una volta per visita. Torna prima se il carrello cambia.
+Products Shown,Prodotti mostrati
+"1 to 10. The others are counted as ""+ N more products"".","Da 1 a 10. Gli altri sono contati come ""+ altri N prodotti""."
+Texts,Testi
+The default texts are translated into the store's language. A text typed here is shown as typed.,I testi predefiniti sono tradotti nella lingua del negozio. Un testo scritto qui compare così com'è.
+Title,Titolo
+Text,Testo
+Button,Pulsante
+Opens the checkout.,Apre il checkout.
+Link,Link
+Closes the popup.,Chiude il popup.
+30 minutes,30 minuti
+1 hour,1 ora
+%1 hours,%1 ore
+Qty: %1,Quantità: %1
++ 1 more product,+ 1 altro prodotto
++ %1 more products,+ altri %1 prodotti
+Something went wrong with the subscription.,Qualcosa è andato storto con l'iscrizione.
+Did you forget something in your cart?,Hai dimenticato qualcosa nel carrello?
+Your products are waiting for you. The order is not finished yet.,I tuoi prodotti ti aspettano. L'ordine non è ancora completato.
+Finish the order,Completa l'ordine
+Continue shopping,Continua gli acquisti
+1. What it does,1. Cosa fa
+"A visitor who has products in the cart and has not finished the order sees a popup: the first products of the cart with their picture, quantity and price, the subtotal, a button that opens the checkout and a link that closes the popup.","Un visitatore che ha prodotti nel carrello e non ha completato l'ordine vede un popup: i primi prodotti del carrello con immagine, quantità e prezzo, il subtotale, un pulsante che apre il checkout e un link che chiude il popup."
+"With SMCstylus Newsletter Coupon, a visitor who can still get its first-order discount also sees its offer at the bottom of the popup and can subscribe from there.","Con SMCstylus Newsletter Coupon, un visitatore che può ancora ottenere lo sconto sul primo ordine vede anche la sua offerta in fondo al popup e può iscriversi da lì."
+2. Settings,2. Impostazioni
+Stores > Configuration > SMCstylus > Cart Reminder. Every setting can be changed per store view. The module is off after installation.,Stores > Configuration > SMCstylus > Cart Reminder. Ogni impostazione può essere cambiata per vista negozio. Dopo l'installazione il modulo è disattivato.
+Setting,Impostazione
+What it does,Cosa fa
+Shows the popup on this store view. Default: No.,Mostra il popup in questa vista negozio. Predefinito: No.
+"Time spent on the site with products in the cart, counted across pages. Default: 60.","Tempo trascorso sul sito con prodotti nel carrello, contato su tutte le pagine. Predefinito: 60."
+Computers only: shown earlier when the mouse leaves the page towards the tabs or the address bar. Default: Yes.,Solo su computer: compare prima quando il mouse lascia la pagina verso le schede o la barra degli indirizzi. Predefinito: Sì.
+"30 minutes to 24 hours, default 24 hours. Counted from closing the popup or pressing its button.","Da 30 minuti a 24 ore, predefinito 24 ore. Contato dalla chiusura del popup o dal clic sul suo pulsante."
+"1 to 10, default 3. The others are counted as ""+ N more products"".","Da 1 a 10, predefinito 3. Gli altri sono contati come ""+ altri N prodotti""."
+"Title, Text, Button, Link","Titolo, Testo, Pulsante, Link"
+"The popup's texts. The default texts are translated into the store's language. A text typed here is shown as typed, so type it in the store view's language.","I testi del popup. I testi predefiniti sono tradotti nella lingua del negozio. Un testo scritto qui compare così com'è, quindi scrivilo nella lingua della vista negozio."
+3. When it is shown,3. Quando compare
+"Only with products in the cart, and never in the cart or the checkout.","Solo con prodotti nel carrello, e mai nel carrello o al checkout."
+"At most once per visit. After it is closed, it stays away for the time set; it comes back sooner when the cart changes.",Al massimo una volta per visita. Dopo la chiusura non ricompare per il tempo impostato; torna prima se il carrello cambia.
+Never on top of the Newsletter Coupon popup: it waits until that one is closed.,Mai sopra il popup di Newsletter Coupon: aspetta che venga chiuso.
+What was shown is remembered in the visitor's browser only; nothing is stored on the server.,Ciò che è stato mostrato viene ricordato solo nel browser del visitatore; nulla viene salvato sul server.
+4. The newsletter offer,4. L'offerta newsletter
+The offer box is added only when all of these are true:,Il riquadro dell'offerta compare solo quando tutte queste condizioni sono vere:
+"SMCstylus Newsletter Coupon is installed and enabled for the store view, with a cart price rule chosen and its popup switched on.","SMCstylus Newsletter Coupon è installato e abilitato per la vista negozio, con una regola prezzo carrello scelta e il suo popup attivo."
+"The rule is active, assigned to the store's website and valid today.","La regola è attiva, assegnata al sito web del negozio e valida oggi."
+The visitor can still get the discount: a logged-in customer with no order on their account or email address and not subscribed yet; a guest who has not subscribed from the popup in this browser.,Il visitatore può ancora ottenere lo sconto: un cliente connesso senza ordini sul suo account o indirizzo email e non ancora iscritto; un ospite che non si è iscritto dal popup in questo browser.
+"Its title, text, button and small print are the Newsletter Coupon popup's, with {{discount}} filled in, and its conditions are the rule's label for the store view. Change them in the Newsletter Coupon settings and in the rule; nothing is copied here.","Titolo, testo, pulsante e note sono quelli del popup di Newsletter Coupon, con {{discount}} compilato, e le condizioni sono l'etichetta della regola per la vista negozio. Si cambiano nelle impostazioni di Newsletter Coupon e nella regola; qui non viene copiato nulla."
+"The e-mail address goes to Newsletter Coupon, exactly as from its own popup: the visitor gets the confirmation e-mail, and the code after confirming.","L'indirizzo email va a Newsletter Coupon esattamente come dal suo popup: il visitatore riceve l'email di conferma e, dopo aver confermato, il codice."
+"When the reminder showed the offer, the Newsletter Coupon popup is not shown in the same visit. Without Newsletter Coupon the reminder shows only the cart.","Se il promemoria ha mostrato l'offerta, il popup di Newsletter Coupon non compare nella stessa visita. Senza Newsletter Coupon il promemoria mostra solo il carrello."
+5. Page cache and theme,5. Cache di pagina e tema
+"The popup is part of the cached page. The cart and whether the visitor may see the offer are loaded by the browser with Magento's customer data, so the full page cache and Varnish keep working.","Il popup fa parte della pagina in cache. Il carrello e il diritto del visitatore a vedere l'offerta vengono caricati dal browser con i dati cliente di Magento, quindi la cache di pagina e Varnish continuano a funzionare."
+"The look follows the Newsletter Coupon popup. A theme can change the colours with CSS custom properties on .smc-cr, for example:","L'aspetto segue il popup di Newsletter Coupon. Un tema può cambiare i colori con proprietà CSS personalizzate su .smc-cr, per esempio:"

@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_CartReminder – Reload the offer section after a subscription or an order.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-cart-reminder
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Customer:etc/sections.xsd">
+    <action name="smcnewslettercoupon/subscribe/index">
+        <section name="smc-cart-reminder"/>
+    </action>
+    <action name="newsletter/subscriber/new">
+        <section name="smc-cart-reminder"/>
+    </action>
+    <action name="newsletter/manage/save">
+        <section name="smc-cart-reminder"/>
+    </action>
+    <action name="rest/*/V1/carts/*/payment-information">
+        <section name="smc-cart-reminder"/>
+    </action>
+    <action name="rest/*/V1/guest-carts/*/payment-information">
+        <section name="smc-cart-reminder"/>
+    </action>
+</config>

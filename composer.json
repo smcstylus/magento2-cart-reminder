@@ -1,0 +1,82 @@
+{
+    "name": "smcstylus/module-cart-reminder",
+    "description": "SMCstylus Cart Reminder (Magento 2) – a popup reminds visitors of the products left in their cart, with a button to finish the order and, with SMCstylus Newsletter Coupon, its first-order discount offer.",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "MIT",
+    "require": {
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
+        "magento/framework": "*",
+        "magento/module-checkout": "*",
+        "magento/module-customer": "*",
+        "smcstylus/module-main-core": ">=1.14.0"
+    },
+    "suggest": {
+        "smcstylus/module-newsletter-coupon": "Adds its first-order discount offer to the reminder"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "SMCstylus\\CartReminder\\": ""
+        }
+    },
+    "authors": [
+        {
+            "name": "Mihai Calin Simion",
+            "email": "simion.mihai.calin@gmail.com",
+            "homepage": "https://smcstylus.com",
+            "role": "Lead Developer"
+        },
+        {
+            "name": "SMCstylus Dev Team",
+            "homepage": "https://www.smcstylus.com/",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/smcstylus/magento2-cart-reminder/issues",
+        "source": "https://github.com/smcstylus/magento2-cart-reminder"
+    },
+    "homepage": "https://github.com/smcstylus/magento2-cart-reminder",
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "extra": {
+        "map": [
+            [
+                "*",
+                "SMCstylus/CartReminder"
+            ]
+        ],
+        "smcstylus": {
+            "icon_class": "ri-shopping-cart-2-line",
+            "menu_group": "marketing",
+            "urls": {
+                "repository": "https://github.com/smcstylus/magento2-cart-reminder",
+                "docs": "https://github.com/smcstylus/magento2-cart-reminder#readme",
+                "changelog": "https://github.com/smcstylus/magento2-cart-reminder/blob/main/CHANGELOG.md"
+            },
+            "release_date": "2026-11-02",
+            "magento": {
+                "min": "2.4.6",
+                "maxTested": "2.4.6-p15"
+            },
+            "php": {
+                "min": "8.1",
+                "maxTested": "8.1"
+            },
+            "requires": [
+                "SMCstylus_MainCore>=1.14.0"
+            ],
+            "keywords": [
+                "magento2",
+                "cart",
+                "reminder",
+                "popup",
+                "abandoned cart",
+                "smcstylus"
+            ]
+        }
+    }
+}
